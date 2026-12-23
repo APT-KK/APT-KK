@@ -1,11 +1,5 @@
-<p>
-<picture>
-<source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-<img src="assets/hero-light.svg" width="100%" alt="Kabeer Khosla, drawn as two rows of islands on a nautical chart, with a turning lighthouse beam and a small boat sailing past">
-</picture>
-</p>
 
-I'm Kabeer. I work on the CMS behind [iitr.ac.in](https://www.iitr.ac.in) with [IMG, IIT Roorkee](https://github.com/IMGIITRoorkee), maintain an open map of the campus, and build small harnesses to see how coding agents fail.
+I'm Kabeer. I work on the CMS behind [iitr.ac.in](https://www.iitr.ac.in) with [IMG, IIT Roorkee](https://github.com/IMGIITRoorkee) and build small harnesses to see how coding agents fail.
 
 <p align="center">
 <a href="https://imgiitroorkee.github.io/mergefest-naksha/">
