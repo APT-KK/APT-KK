@@ -1,5 +1,5 @@
 
-I'm Kabeer. I work on the CMS behind [iitr.ac.in](https://www.iitr.ac.in) with [IMG, IIT Roorkee](https://github.com/IMGIITRoorkee) and build small harnesses to see how coding agents fail.
+I'm Kabeer. I work on the CMS behind [iitr.ac.in](https://www.iitr.ac.in) with [IMG, IIT Roorkee](https://github.com/IMGIITRoorkee).
 
 <p align="center">
 <a href="https://imgiitroorkee.github.io/mergefest-naksha/">
