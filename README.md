@@ -2,10 +2,10 @@
 I'm Kabeer. I work on the CMS behind [iitr.ac.in](https://www.iitr.ac.in) with [IMG, IIT Roorkee](https://github.com/IMGIITRoorkee).
 
 <p align="center">
-<a href="https://imgiitroorkee.github.io/mergefest-naksha/">
+<a href="https://github.com/APT-KK/Android_Malware_Analysis">
 <picture>
-<source media="(prefers-color-scheme: dark)" srcset="assets/naksha-dark.svg">
-<img src="assets/naksha-light.svg" width="49%" alt="Naksha: an open map of the IIT Roorkee campus, which I maintain. TypeScript and MapLibre.">
+<source media="(prefers-color-scheme: dark)" srcset="assets/android-dark.svg">
+<img src="assets/android-light.svg" width="49%" alt="Android malware analysis: spots malware from an app's permissions. PyTorch, with each training stage logged on a blockchain.">
 </picture>
 </a>
 <a href="https://github.com/IMGIITRoorkee/chakra-core">
@@ -65,7 +65,7 @@ I'm Kabeer. I work on the CMS behind [iitr.ac.in](https://www.iitr.ac.in) with [
 <br>
 
 - [ParkWatch](https://github.com/zer0-data/parkwatch): parking-violation hotspots and patrol routes for Bengaluru traffic teams, built with a team for a hackathon
-- [Android malware analysis](https://github.com/APT-KK/Android_Malware_Analysis): a permission-based malware classifier whose training data is logged on a small blockchain
+- [Naksha](https://imgiitroorkee.github.io/mergefest-naksha/): an open map of the IIT Roorkee campus, which I maintain
 - [Elyx Health Journey](https://github.com/APT-KK/Elyx_Health_Journey): a health dashboard with a Gemini-powered coach
 - [GraamSeva](https://github.com/Bhavi-1266/GraamSeva): speech-to-text and a multilingual chatbot, for a team hackathon project
 - [Two-word Wordle](https://github.com/APT-KK/JS-Assignment-2025): guess two words at once

@@ -5,9 +5,9 @@ GLYPHS = json.loads((ROOT / "scripts/glyphs.json").read_text())
 # Nautical chart colours: buff land, blue shallows, magenta annotations. Dark is the night chart.
 THEMES = {
     "light": dict(sea="#e9f5fb", s1="#d3eaf6", s2="#b9ddf0", s3="#98cbe6", s4="#74b4d8", line="#2f7ba3", ink="#0f2f40",
-                  soft="#41687c", land="#f6d981", landd="#d9b04b", landdd="#b98f30", green="#a9c77f", mag="#b80f7d", paper="#ffffff"),
+                  soft="#41687c", land="#f6d981", landd="#d9b04b", landdd="#b98f30", landt="#0f2f40", green="#a9c77f", mag="#b80f7d", paper="#ffffff"),
     "dark": dict(sea="#06202f", s1="#0a2a3d", s2="#0e374e", s3="#134763", s4="#1b5c7d", line="#4c9cc2", ink="#e8f3f7",
-                 soft="#93b7c7", land="#edcb6b", landd="#b98f35", landdd="#80611f", green="#6f9a5b", mag="#ff62bd", paper="#0f3247"),
+                 soft="#93b7c7", land="#edcb6b", landd="#b98f35", landdd="#80611f", landt="#0f2f40", green="#6f9a5b", mag="#ff62bd", paper="#0f3247"),
 }
 def outline(m):
     """Turn one <text> element into a <path>."""

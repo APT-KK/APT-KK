@@ -8,17 +8,19 @@ def card(name, title, l1, l2, art, css, alt):
          + T(32, 324, title, 35, "w") + T(32, 364, l1, 24, col="soft") + T(32, 396, l2, 24, col="soft"))
     svg(name, 640, 440, b, css, alt)
 
-# Naksha: a campus map, a route drawing itself, a pin landing
-blocks = [(40,30,96,58),(160,24,70,70),(256,34,120,50),(410,26,80,66),(520,36,90,52),(36,128,70,50),(134,122,100,64),(270,124,84,58),(394,130,92,54),(522,124,84,66),(44,214,110,60),(190,220,90,60),(320,216,120,60),(480,222,110,60)]
-art = ('<rect width="640" height="272" fill="{{green}}" fill-opacity=".45"/><g stroke="{{paper}}" stroke-width="15" fill="none"><path d="M-10 108H650M-10 200H650M144-10V108M118 108V200M245-10V290M374 108V290M500-10V290"/></g>'
-       + "".join(f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="3" fill="{{{{landd}}}}" transform="translate(3 5)"/><rect x="{x}" y="{y}" width="{w}" height="{h}" rx="3" fill="{{{{land}}}}"/>' for x, y, w, h in blocks)
-       + '<path class="r" pathLength="100" d="M70 200H245V108H500V84" fill="none" stroke="{{mag}}" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/><circle cx="70" cy="200" r="11" fill="{{paper}}" stroke="{{mag}}" stroke-width="6"/>'
-       '<ellipse class="sh" cx="500" cy="84" rx="13" ry="5" fill="#000" fill-opacity=".4"/><g transform="translate(0 24)"><g class="pin"><path d="M500 60C484 36 478 28 478 15a22 22 0 0 1 44 0C522 28 516 36 500 60z" fill="{{mag}}"/><circle cx="500" cy="15" r="8" fill="{{paper}}"/></g></g>')
-card("naksha", "Naksha", "An open map of the IIT Roorkee campus.", "I maintain it. TypeScript and MapLibre.", art,
-     ".r{stroke-dasharray:100 100;animation:r 7s ease-in-out infinite}@keyframes r{0%{stroke-dashoffset:100}45%,92%{stroke-dashoffset:0;opacity:1}98%,to{stroke-dashoffset:0;opacity:0}}"
-     ".pin{animation:pin 7s infinite}@keyframes pin{0%,43%{transform:translateY(-90px);animation-timing-function:ease-in}50%{transform:none;animation-timing-function:ease-out}54%{transform:translateY(-14px);animation-timing-function:ease-in}58%,92%{transform:none;opacity:1}98%,to{transform:none;opacity:0}}"
-     ".sh{transform-box:fill-box;transform-origin:center;animation:sh 7s infinite}@keyframes sh{0%,42%{transform:scale(0)}50%,92%{transform:none}98%,to{transform:scale(0)}}",
-     "Naksha: an open map of the IIT Roorkee campus, which I maintain. TypeScript and MapLibre.")
+# Android malware: permissions are scanned, each selection stage is chained as a block, then the verdict
+perms = "".join(f'<rect x="62" y="{y}" width="{w}" height="14" rx="4" fill="{{{{s4}}}}"/>' + (f'<rect class="hit" x="62" y="{y}" width="{w}" height="14" rx="4" fill="{{{{mag}}}}"/>' if bad else "")
+                for y, w, bad in ((66, 92, 0), (92, 70, 1), (118, 98, 0), (144, 82, 1), (170, 60, 0), (196, 90, 1)))
+chain = "".join(f'<g class="b{i}"><path d="M{x-44} 136h40" stroke="{{{{ink}}}}" stroke-width="7" stroke-linecap="round"/><rect x="{x}" y="96" width="92" height="80" rx="8" fill="{{{{land}}}}" stroke="{{{{ink}}}}" stroke-width="3"/>{T(x+46,143,t,22,col="landt",anchor="middle")}</g>'
+                for i, (x, t) in enumerate(((236, "filter"), (368, "verify"), (500, "select"))))
+card("android", "Android malware analysis", "Spots malware from an app's permissions. PyTorch,", "with each training stage logged on a blockchain.",
+     f'<rect x="40" y="22" width="142" height="228" rx="20" fill="{{{{ink}}}}"/><rect x="50" y="44" width="122" height="184" rx="6" fill="{{{{paper}}}}"/>{perms}'
+     f'<rect class="scan" x="32" y="50" width="158" height="6" rx="3" fill="{{{{mag}}}}"/>{chain}<g class="ver">{T(414,58,"malware found",26,col="mag",anchor="middle")}</g>',
+     ".scan{animation:scan 8s ease-in-out infinite}@keyframes scan{0%{transform:none}30%{transform:translateY(168px)}45%,to{transform:none}}"
+     ".hit{animation:hit 8s infinite}@keyframes hit{0%,14%{opacity:0}26%,93%{opacity:1}98%,to{opacity:0}}"
+     + "".join(f".b{i}{{animation:b{i} 8s infinite}}@keyframes b{i}{{0%,{30+i*13}%{{opacity:0;transform:translateX(50px)}}{38+i*13}%,93%{{opacity:1;transform:none}}98%,to{{opacity:0;transform:none}}}}" for i in range(3))
+     + ".ver{animation:ver 8s infinite}@keyframes ver{0%,68%{opacity:0}73%,93%{opacity:1}98%,to{opacity:0}}",
+     "Android malware analysis: spots malware from an app's permissions. PyTorch, with each training stage logged on a blockchain.")
 
 # Chakra: page XML goes into the wheel, built pages come out
 spokes = "".join(f'<path d="M0-20V-80" transform="rotate({i*15})"/>' for i in range(24))
