@@ -1,80 +1,20 @@
-
 I'm Kabeer. I work on the CMS behind [iitr.ac.in](https://www.iitr.ac.in) with [IMG, IIT Roorkee](https://github.com/IMGIITRoorkee).
 
-<p align="center">
-<a href="https://github.com/APT-KK/Android_Malware_Analysis">
-<picture>
-<source media="(prefers-color-scheme: dark)" srcset="assets/android-dark.svg">
-<img src="assets/android-light.svg" width="49%" alt="Android malware analysis: spots malware from an app's permissions. PyTorch, with each training stage logged on a blockchain.">
-</picture>
-</a>
-<a href="https://github.com/IMGIITRoorkee/chakra-core">
-<picture>
-<source media="(prefers-color-scheme: dark)" srcset="assets/chakra-dark.svg">
-<img src="assets/chakra-light.svg" width="49%" alt="Chakra: the CMS that publishes iitr.ac.in. I work on its Scala transpiler, Django API and Next.js editor.">
-</picture>
-</a>
-</p>
+Outside that I write reinforcement-learning tasks for AI agents. I take a science or engineering problem, write it out down to the exact limits an answer has to meet, then read the agents' runs and work out why they failed.
 
-<p align="center">
-<a href="https://github.com/APT-KK/mini-harness">
-<picture>
-<source media="(prefers-color-scheme: dark)" srcset="assets/harness-dark.svg">
-<img src="assets/harness-light.svg" width="49%" alt="mini-harness: a coding agent built without a framework. It cannot say it is done until the tests pass.">
-</picture>
-</a>
-<a href="https://github.com/APT-KK/feedback-backfires-replication">
-<picture>
-<source media="(prefers-color-scheme: dark)" srcset="assets/feedback-dark.svg">
-<img src="assets/feedback-light.svg" width="49%" alt="Feedback that backfires: a replication on Qwen2.5-Coder-7B. The model repeats a failed call within 3 calls 41% of the time when the call stays in context, and 8% when it is replaced by a description.">
-</picture>
-</a>
-</p>
+<p><a href="https://github.com/IMGIITRoorkee/chakra-core"><img src="assets/chakra.svg" width="100%" align="top" alt="iitr.ac.in, set in blocks that a cursor drags around. Chakra is the CMS that publishes it. I work on the Scala transpiler, the Django API and the Next.js editor."></a><a href="https://github.com/APT-KK/mini-harness"><img src="assets/harness.svg" width="100%" align="top" alt="The word done runs into a wall marked tests, twice, before the wall lifts. mini-harness is a coding agent I built without a framework. It can&#x27;t finish until the tests pass."></a><a href="https://github.com/APT-KK/feedback-backfires-replication"><img src="assets/feedback.svg" width="100%" align="top" alt="Show a small model the call it just got wrong, and it often makes it again: 41% of failed calls were repeated within three calls when left in the context, 8% when swapped for a description. My replication on Qwen2.5-Coder-7B."></a><a href="https://github.com/APT-KK/GNSS_Spoofing"><img src="assets/gnss.svg" width="100%" align="top" alt="Eight satellite signals drift separately, then lock together when one transmitter fakes them all. My GNSS spoofing detector is a transformer built for the ARIES hackathon at IIT Delhi, best-fold F1 0.98. The signals are a sketch."></a><a href="https://github.com/APT-KK/Android_Malware_Analysis"><img src="assets/android.svg" width="100%" align="top" alt="Names of Android permissions, sized by how much each weighed: read settings and write media storage are the biggest. Finds Android malware from the permissions an app asks for. PyTorch, with every training stage logged on a blockchain."></a><img src="assets/rowing.svg" width="100%" align="top" alt="Everyday is a misery, keep rowing. The words are drawn by short lines, one for each of my contributions in the last year, each stopped where it ran into a letter."></p>
 
-<p align="center">
-<a href="https://github.com/APT-KK/GNSS_Spoofing">
-<picture>
-<source media="(prefers-color-scheme: dark)" srcset="assets/gnss-dark.svg">
-<img src="assets/gnss-light.svg" width="49%" alt="GNSS spoofing detector: a transformer that spots fake GPS signals, built for the ARIES hackathon at IIT Delhi. Best-fold validation F1 0.98.">
-</picture>
-</a>
-<a href="https://github.com/APT-KK/MemoRise">
-<picture>
-<source media="(prefers-color-scheme: dark)" srcset="assets/memorise-dark.svg">
-<img src="assets/memorise-light.svg" width="49%" alt="MemoRise: event photos sorted into albums, with AI tags and role-based access. Django and React.">
-</picture>
-</a>
-</p>
-
-<p>
-<picture>
-<source media="(prefers-color-scheme: dark)" srcset="assets/flags-dark.svg">
-<img src="assets/flags-light.svg" width="100%" alt="Tools I use: Python, TypeScript, React, Next.js, Django, Scala, PyTorch, Docker, Go, C++">
-</picture>
-</p>
-
-<p>
-<picture>
-<source media="(prefers-color-scheme: dark)" srcset="assets/year-dark.svg">
-<img src="assets/year-light.svg" width="100%" alt="My last year of contributions, drawn as islands rising from a moving sea">
-</picture>
-</p>
+I mostly write Python and TypeScript, and use Django, Next.js, React, Scala, PyTorch, Docker, Go and C++.
 
 <details>
 <summary>More projects</summary>
 <br>
 
-- [ParkWatch](https://github.com/zer0-data/parkwatch): parking-violation hotspots and patrol routes for Bengaluru traffic teams, built with a team for a hackathon
 - [Naksha](https://imgiitroorkee.github.io/mergefest-naksha/): an open map of the IIT Roorkee campus, which I maintain
+- [MemoRise](https://github.com/APT-KK/MemoRise): event photos sorted into albums, with AI tags and role-based access
+- [ParkWatch](https://github.com/zer0-data/parkwatch): parking-violation hotspots and patrol routes for Bengaluru traffic teams, built with a team for a hackathon
 - [Elyx Health Journey](https://github.com/APT-KK/Elyx_Health_Journey): a health dashboard with a Gemini-powered coach
 - [GraamSeva](https://github.com/Bhavi-1266/GraamSeva): speech-to-text and a multilingual chatbot, for a team hackathon project
 - [Two-word Wordle](https://github.com/APT-KK/JS-Assignment-2025): guess two words at once
 
 </details>
-
-<p>
-<picture>
-<source media="(prefers-color-scheme: dark)" srcset="assets/misery-dark.svg">
-<img src="assets/misery-light.svg" width="100%" alt="A small rower crossing a rough sea under their own rain cloud. Everyday is a misery, keep rowing.">
-</picture>
-</p>
